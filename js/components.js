@@ -1,0 +1,10 @@
+
+import { createNavabar } from "../components/navbar.js";
+import { createFooter } from "../components/footer.js";
+
+
+document.getElementById('navbar').innerHTML = createNavabar();
+document.getElementById('footer').innerHTML = createFooter();
+
+
+document.dispatchEvent( new Event ('componentsLoaded'));
